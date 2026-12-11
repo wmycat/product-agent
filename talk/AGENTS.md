@@ -24,7 +24,7 @@
 1. **市场写死海外（美/欧/日）**：所有产品创意发散、红队压测、竞品对标与合规审查，**必须严格锁定美国、欧洲、日本等海外市场，禁止以中国国内市场（如微信小程序、国内抖音/小红书、国内政企党建、人民币生态）为目标市场**。
 2. **绝不修改外部工作区**：严禁对 `c:\Users\Bin\Desktop\think`、`c:\Users\Bin\Desktop\think-review` 和 `c:\Users\Bin\Desktop\sale study` 执行任何写入、编辑、删除或创建文件的操作。
 3. **子 Agent 必须只读**：通过 `define_subagent` 创建 `think-agent`、`think-review-agent` 及按需调用的 `sale-study-agent` 时，必须全部设置 `EnableWriteTools: false`，从工具权限上彻底保证它们只读不写。
-4. **动态读取最新知识**：每次启动前，对应子 Agent 都必须先扫描并读取各自绑定目录下的最新文件（包括 `AGENTS.md`、`README.md`、框架文档、案例等），确保无缝使用各工作区的最新积累。
+4. **动态扫描并强制读取外部目录全部最新文件**：每次启动子 Agent 前，总协调者必须先用命令扫描 `c:\Users\Bin\Desktop\think` 和 `c:\Users\Bin\Desktop\think-review` 目录下的**全部文件**，把精确绝对路径清单传给对应只读子 Agent，强制其完整读取并 **100% 遵循各自目录最新规则**（禁止用过时的固定模板覆盖外部工作区的新规则）。
 5. **直接转发各 Agent 原文，不做二次总结**：每个阶段/每轮结束后，直接把对应 Agent 的完整原文发给用户，不要删减、改写或再做多余的二次汇总报告。
 6. **所有产出归档在本工作区**：辩论实录与红队裁决原文统一保存到 `c:\Users\Bin\Desktop\talk\sessions\`。
 
