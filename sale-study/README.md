@@ -2,7 +2,7 @@
 
 系统调研优秀网站，沉淀**完整单站深度调研档案**（`cases/`，统一 7 大模块：产品与卖点、商业变现、冷启动与增长、网站内容与高转化页面、**产品证明力评估**、技术栈与壁垒、借鉴与避坑）与**跨站通用营销框架总库**（[marketing-frameworks.md](./marketing-frameworks.md)），方便后续做项目时随时按品类/阶段选型并直接参考竞品实施细节。
 
-## 已调研网站对比表（共 10 站）
+## 已调研网站对比表（共 12 站）
 
 | 网站 | 赛道与体量 | 定价模式 | 核心增长引擎 | 核心转化杀手锏 | 产品证明力评估（重点） | 完整档案 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,9 +16,13 @@
 | **PostPeer.dev** | 统一社媒发布 API（8个月从`$34`飙至**`$8,675 MRR`** / 月流水`$12K+`） | 无限绑定账号 + 订阅(`$33/$43/$120`,年付-30%) + 永不过期PAYG + X高成本透明转嫁 | 344页Day-Zero B2D SEO（44免费工具+39二维API+9报错词典+13替代+MCP/Skills）+ Zapier/Make/n8n + Endorsely 30%联盟（零广告） | 无限账号打穿竞品痛点 + 中档贵`$10`额度翻3倍 + Crisp分钟级创始人客服 + TrustMRR透明背书 | **8.0/10**｜首屏真实终端POST请求 + 中段可复制SDK/MCP/Skills CLI代码块，但**月付文案Bug + 未登录Playground 401**扣分 | [postpeer.dev.md](./cases/postpeer.dev.md) |
 | **Hi3D.ai** | 自研大模型 AI 3D 与打印平台（宣称`200万+`创作者） | 免费100积分**不给下载** + 首年3折(`$5.97/月`起) + 会员1+1加量包 + 实体定制到家 | 7大广告像素饱和买量 + 10语种1,400+页SEO + YouTube KOL折扣码 + PR通稿 + 送100台3D打印机抽奖 | 2D高清细节放大镜 + 拆件打印/切片软件直连 + 实体定制到家 + 支付宝/银联/LINE本地化 | **7.5/10**｜2D放大镜+4阶段工作流视频+PR/200万社证包装强，但**加载超时/白块占位/WebGL卡死+权益矛盾**拉分 | [hi3d.ai.md](./cases/hi3d.ai.md) |
 | **TheFaceAnalysis.com** | 浏览器端 478 点人脸几何测量 + AI 医美/造型模拟（Indiex 矩阵新站） | 27免费工具全本地零限额 + 一次性报告(`$3.99`/`$9.99`) + 永不过期积分包(`$4.99`起) + 订阅 + Whop(MoR) | 168页英文SEO(40医美模拟+35指南/评测) + 开源数据集/MCP/**可嵌入Widget输出给传统美容眼镜店拿外链** + 40KB `llms.txt` | 免登录免传图3张示例脸秒跑478点网格 + 未使用积分永久随时可退 + 主动披露2D测不了什么/相关系数`ρ=-0.07` | **8.0/10**｜首屏本地秒跑478点网格+6张真实报告样本极强，但**移动端结果丢3个分数卡+悬浮Analyze键遮挡CTA+跨页丢图**拉分 | [thefaceanalysis.com.md](./cases/thefaceanalysis.com.md) |
+| **LensUp.ai** | 纯浏览器端零上传文档扫描与 PDF 工具矩阵（54工具，Springtide Labs LLC） | 54工具免费无水印(AdSense兜底) + Pro订阅(`$8/月`或`$70/年`去广告/批量/10GB云存) + Stripe & Waffo双MoR | 458页20语种非对称SEO（**各国本土政务/13个`/kb/`限容页+HWP/MSG/Typst冷门格式**）+ 6篇硬核竞品实测 + 抓包CSV自证 + AlternativeTo/Reddit | 纯端侧ONNX/Wasm免登录直出无水印PDF + `/verify-no-upload/` 原始CSV实锤巨头上传 + 中文隐藏Pro聚焦海外付费 | **7.0/10**｜本地真跑4角矫正/盖章/压缩+抓包CSV极硬核，但**缺首屏一键示例图与社证+移动端Toast遮挡导出键**扣分 | [lensup.ai.md](./cases/lensup.ai.md) |
+| **PostalCodeFinder.net** | 全球 113 国 / 200 万+ 邮编查询与地址工具站（Directory.bg 矩阵） | **纯免费零广告养权期**（条款与联系页预留未来广告变现；OpenFreeMap/Hostinger 极致压低运维成本） | **151个子Sitemap百万级pSEO**（35分片英国邮编聚合7大政府开放数据）+ 51国反向无邮编长尾 + 嵌入搜索框拿外链 + Windows/Edge商店 | 首屏IP自动命中附近邮编 + 英国页7组官方数据(人口/学校/宽带/洪水/食品卫生)彻底防薄页 + 0广告极速体验 | **8.0/10**｜首屏即时IP证明+移动端宽表规范滚动+0广告极干净，但**搜10001按国家字母排挤掉纽约+美页缺复制键**扣分 | [postalcodefinder.net.md](./cases/postalcodefinder.net.md) |
 
-## 核心方法论与跨站框架总库
+## 核心方法论与专题索引总库
 
-- [research-sop.md](./research-sop.md) — **网站深度调研与立项评估 SOP**（5 轮看站标准流程、历史拐点还原与 Sitemap 追踪、双端实测、生意账与 100 分选词表、8 维词根扩词、Agent 自动化边界）
-- [marketing-frameworks.md](./marketing-frameworks.md) — 跨网站提炼的可复用营销框架（定价漏斗、SEO/GEO、工具引流、信任反顾虑、冷启动与分发杠杆、产品证明力设计、**稀缺外链、老词冷启动与转化实验护栏**）
+- [monetization-matrix.md](./monetization-matrix.md) — **全案例「商业模式与变现逻辑」总表（12 站全量）**（收费形态、价格梯度、算力控本、转化锚定、支付栈、退款机制与场景速查标签）
+- [growth-coldstart-matrix.md](./growth-coldstart-matrix.md) — **全案例「冷启动与增长路径」总表（12 站全量）**（获客引擎、0→1 冷启动动作、SEO 规模与选词策略、稀缺外链、GEO 基建与策略速查标签）
 - [product-proof-architecture.md](./product-proof-architecture.md) — **产品证明力 × 网站结构映射表**（逐站拆解：流量入口 → 首屏结构 → 中段实证模块 → 定价前临门一脚 → 结构断点）
+- [research-sop.md](./research-sop.md) — **网站深度调研与立项评估 SOP**（5 轮看站标准流程、历史拐点还原与 Sitemap 追踪、双端实测、生意账与 100 分选词表、8 维词根扩词、Agent 自动化边界）
+- [marketing-frameworks.md](./marketing-frameworks.md) — 跨网站提炼的可复用营销框架（定价漏斗、SEO/GEO、工具引流、信任反顾虑、冷启动与分发杠杆、产品证明力设计、稀缺外链、老词冷启动与转化实验护栏）
